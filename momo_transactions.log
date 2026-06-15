@@ -1,0 +1,9 @@
+2026-06-15 16:14:15,420 -ERROR - ERROR - ERROR - InvalidAmountError: Attempted to process --100 VND
+2026-06-15 16:15:19,725 -ERROR - ERROR - invalid literal for int() with base 10: 'a'
+2026-06-15 21:00:12,085 -ERROR - name 'intput' is not defined
+2026-06-15 21:00:34,148 -ERROR - name 'intput' is not defined
+2026-06-15 21:01:20,797 -ERROR - name 'intput' is not defined
+2026-06-15 21:01:38,792 -ERROR - name 'intput' is not defined
+2026-06-15 21:07:10,558 -INFO - Deposit successful: +100000 VND. Current Balance: 100000
+2026-06-15 21:07:20,169 -ERROR - InvalidAmountError: Attempted to process -10000 VND.
+2026-06-15 21:07:37,842 -ERROR - ValueError: Invalid numeric input for deposit.
